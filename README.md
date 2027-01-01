@@ -7,8 +7,8 @@ A page that follows Indian consumer brands over time, to help a venture team dec
 ## Put it online
 
 1. Create a repository on GitHub and add these files, keeping the folders as they are.
-2. Open Settings, then Pages. Under "Build and deployment", choose "Deploy from a branch", then `main` and `/ (root)`. GitHub Pages needs a public repository unless you have a paid plan.
-3. Open the Actions tab, choose "Daily update" and run it once. After that it runs every morning at about 8:00 in India.
+2. Open Settings, then Pages. Under "Build and deployment", set "Source" to "GitHub Actions". GitHub Pages needs a public repository unless you have a paid plan.
+3. Open the Actions tab, choose "Daily update" and run it once. After that it runs every morning at about 8:00 in India, and whenever files are changed, and puts the latest version online each time.
 
 ## What updates by itself
 

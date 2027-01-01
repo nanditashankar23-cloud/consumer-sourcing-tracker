@@ -27,7 +27,7 @@ none(){return{}}};
 function value(o,P,cash,flat,B){const mg=o.e5/o.r5;o.cash=cash;o.m5=mg*100;o.eff=flat?P.m:P.m*Math.max(.4,Math.min(1,1-(.1-mg)*5));o.price=Math.max(0,(o.r5*o.eff-cash)*.9/P.r);if(B.val){o.need=B.val*P.r/.9+cash;o.needm=o.need/o.r5;o.needr=o.need/P.m}return o}
 function solve(C,P){const V={...C.base,...P,...MODELS[C.model](P,C.base)};(C.calc||[]).forEach(([n,e])=>V[n]=calc(e,V));return V}
 
-const fmt=(d,v)=>d.u==='%'?v+'%':d.u==='x'?v+'x':d.u==='INR'?'INR '+num(v,v%1?1:0):num(v,v%1?1:0)+(d.u?' '+d.u:'');
+const fmt=(d,v)=>/^INR ./.test(d.u||'')?'INR '+num(v,v%1?1:0)+d.u.slice(3):d.u==='%'?v+'%':d.u==='x'?v+'x':d.u==='INR'?'INR '+num(v,v%1?1:0):num(v,v%1?1:0)+(d.u?' '+d.u:'');
 const B={
 p:(b,V)=>`<p>${md(live(b.x,V))}</p>`,h3:(b,V)=>`<h3 class="sp">${md(live(b.x,V))}</h3>`,src:(b,V)=>`<p class="m">${md(live(b.x,V))}</p>`,
 in:(b,V)=>`<p class="in">${md(live(b.x,V))}</p>`,pass:(b,V)=>`<p class="pass">${md(live(b.x,V))}</p>`,
@@ -40,7 +40,7 @@ cols:(b,V)=>{const v=b.i.map(r=>val(r[1],V)),m=Math.max(...v);return `<div class
 kf:(b,V)=>`<div class="kf">${b.i.map(([a,t])=>`<div><b>${md(live(a,V))}</b>${md(live(t,V))}</div>`).join('')}</div>`,
 table:(b,V)=>`<div class="scroll"><table class="stack"><thead><tr>${b.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.r.map(r=>`<tr>${r.map((c,i)=>`<td${i?` data-l="${esc(b.h[i])}"`:''}>${md(live(c,V))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`,
 list:(b,V)=>`<ul>${b.i.map(x=>`<li>${md(live(x,V))}</li>`).join('')}</ul>`,
-swing:(b,V,C,P)=>{const k=C.swing.out,tr=C.swing.r.map(([n,a,c])=>({d:C.in[n],a,c,pa:solve(C,{...P,[n]:a})[k],pb:solve(C,{...P,[n]:c})[k]})).sort((i,j)=>Math.abs(j.pb-j.pa)-Math.abs(i.pb-i.pa)),m=Math.max(V[k],...tr.flatMap(t=>[t.pa,t.pb]),1e-9),X=v=>4+v/m*90,n=v=>num(v,m<50?1:0);
+swing:(b,V,C,P)=>{const k=C.swing.out,tr=C.swing.r.map(([n,a,c])=>({d:C.in[n],a,c,pa:solve(C,{...P,[n]:a})[k],pb:solve(C,{...P,[n]:c})[k]})).sort((i,j)=>Math.abs(j.pb-j.pa)-Math.abs(i.pb-i.pa)),all=[V[k],...tr.flatMap(t=>[t.pa,t.pb])],m0=Math.min(0,...all),m=Math.max(...all,m0+1e-9)-m0,X=v=>4+(v-m0)/m*90,n=v=>num(v,m<50?1:0);
 return tr.map(t=>{const lo=Math.min(t.pa,t.pb),hi=Math.max(t.pa,t.pb),near=X(hi)-X(lo)<11;return `<div class="tor"><span><b style="font-weight:600">${esc(t.d.s||t.d.l)}</b><br><span class="m">${esc(fmt(t.d,t.a))} to ${esc(fmt(t.d,t.c))}</span></span><div class="tr"><i style="left:${X(lo)}%;width:${Math.max(.5,X(hi)-X(lo))}%"></i><s style="left:${X(V[k])}%"></s>${near?`<em style="left:${(X(lo)+X(hi))/2}%">${n(lo)} to ${n(hi)}</em>`:`<em style="left:${X(lo)}%">${n(lo)}</em><em style="left:${X(hi)}%">${n(hi)}</em>`}</div></div>`}).join('')+`<p class="m">${esc(C.swing.t)} The vertical mark is the current answer. The ranges are the author’s assumptions.</p>`}};
 
 let IDX=null;const home='index.html';
