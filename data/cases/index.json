@@ -23,6 +23,12 @@
  ],
  "c": [
   {
+   "id": "aceblend",
+   "n": "Ace Blend",
+   "g": "w",
+   "q": "From under INR 50 Cr to a rate of INR 250 Cr in about 18 months"
+  },
+  {
    "id": "anveshan",
    "n": "Anveshan",
    "g": "f",
@@ -96,16 +102,34 @@
    "u": "deconstruct.html"
   },
   {
+   "id": "farmley",
+   "n": "Farmley",
+   "g": "f",
+   "q": "Goods fell from INR 78 to INR 71 of every INR 100, and the price asked doubled"
+  },
+  {
    "id": "fastup",
    "n": "Fast&Up (Fullife)",
    "g": "f",
    "q": "Advertising more than doubled, and the question is what it bought"
   },
   {
+   "id": "fillime",
+   "n": "Filli & Me",
+   "g": "h",
+   "q": "A INR 3,500 school bag, bought once a year and mostly in June"
+  },
+  {
    "id": "foxtale",
    "n": "Foxtale",
    "g": "b",
    "q": "Revenue nearly doubled, and costs grew by slightly more than revenue did"
+  },
+  {
+   "id": "goodmonk",
+   "n": "Good Monk",
+   "g": "w",
+   "q": "Nutrition nobody can taste, and whether anyone notices when it runs out"
   },
   {
    "id": "gramiyaa",
@@ -204,6 +228,18 @@
    "q": "Growth that started paying for itself, just before a plan for 500 shops"
   },
   {
+   "id": "nootie",
+   "n": "Nootie",
+   "g": "h",
+   "q": "Profitable at INR 33 Cr, with a brand and eight shops in one company"
+  },
+  {
+   "id": "nua",
+   "n": "Nua",
+   "g": "w",
+   "q": "Five times the sales in two years, and profitable, with no accounts to show it yet"
+  },
+  {
    "id": "ptal",
    "n": "P-TAL",
    "g": "h",
@@ -226,6 +262,18 @@
    "n": "Perfora",
    "g": "w",
    "q": "The margin repair looks larger in one line of the accounts than in the total"
+  },
+  {
+   "id": "phab",
+   "n": "Phab",
+   "g": "f",
+   "q": "Half its sales are in shops, at nearly three times the price of a SuperYou wafer"
+  },
+  {
+   "id": "pilgrim",
+   "n": "Pilgrim",
+   "g": "b",
+   "q": "INR 283 Cr of new sales that cost INR 287 Cr"
   },
   {
    "id": "plum",
@@ -268,6 +316,12 @@
    "n": "SuperBottoms",
    "g": "h",
    "q": "The loss more than halved with advertising held flat, and growth slowed to 12%"
+  },
+  {
+   "id": "supertails",
+   "n": "Supertails",
+   "g": "h",
+   "q": "A shop for other companies’ pet food, trying to become a clinic"
   },
   {
    "id": "superyou",
