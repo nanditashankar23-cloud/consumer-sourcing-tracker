@@ -54,10 +54,28 @@
    "q": "A company built without investors, in a business that leaves about a rupee an egg"
   },
   {
+   "id": "indewild",
+   "n": "indē wild",
+   "g": "b",
+   "q": "A founder’s audience kept advertising low, until FY26"
+  },
+  {
+   "id": "mosaic",
+   "n": "Man Matters (Mosaic)",
+   "g": "w",
+   "q": "The largest company here, valued at twice what it was in April"
+  },
+  {
    "id": "neemans",
    "n": "Neeman’s",
    "g": "a",
    "q": "Growth that started paying for itself, just before a plan for 500 shops"
+  },
+  {
+   "id": "ptal",
+   "n": "P-TAL",
+   "g": "h",
+   "q": "The company said INR 50 Cr a year, and the accounts say INR 30 Cr"
   },
   {
    "id": "palmonas",
@@ -78,16 +96,52 @@
    "q": "The margin repair looks larger in one line of the accounts than in the total"
   },
   {
+   "id": "plum",
+   "n": "Plum",
+   "g": "b",
+   "q": "Profitable at INR 515 Cr, and looking for money it may not need"
+  },
+  {
+   "id": "renee",
+   "n": "Renee Cosmetics",
+   "g": "b",
+   "q": "The FY27 profit target works, by about INR 4 Cr"
+  },
+  {
+   "id": "sleepyowl",
+   "n": "Sleepy Owl",
+   "g": "f",
+   "q": "Close to break-even after growing 86%, at about twice its revenue"
+  },
+  {
    "id": "superbottoms",
    "n": "SuperBottoms",
    "g": "h",
    "q": "The loss more than halved with advertising held flat, and growth slowed to 12%"
   },
   {
+   "id": "souled",
+   "n": "The Souled Store",
+   "g": "a",
+   "q": "INR 11 of advertising per INR 100 sold, and a profit that depends on its shops"
+  },
+  {
+   "id": "vahdam",
+   "n": "Vahdam",
+   "g": "f",
+   "q": "What INR 1,200 Cr would buy, once the profit is taken apart"
+  },
+  {
    "id": "zoff",
    "n": "Zoff",
    "g": "f",
    "q": "Spices leave INR 34 in every INR 100, and advertising now takes INR 20 of it"
+  },
+  {
+   "id": "zouk",
+   "n": "Zouk",
+   "g": "a",
+   "q": "Two funding rounds in six months, and an advertising bill that has to fall"
   }
  ]
 }
