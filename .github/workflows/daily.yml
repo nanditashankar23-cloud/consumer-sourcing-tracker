@@ -1,0 +1,37 @@
+name: Daily update
+on:
+  schedule:
+    - cron: '30 2 * * *' # 8:00 AM in India
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Headlines
+        id: news
+        continue-on-error: true
+        run: node scripts/news.mjs
+      - name: Shelf numbers
+        id: shelf
+        continue-on-error: true
+        env:
+          SHELF_CSV_URL: ${{ secrets.SHELF_CSV_URL }}
+        run: node scripts/shelf.mjs
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Daily update" && git push)
+      - name: Report a failed source
+        if: steps.news.outcome == 'failure' || steps.shelf.outcome == 'failure'
+        run: |
+          echo "A source could not be read. Open the step above to see why."
+          exit 1
