@@ -49,6 +49,7 @@ svg{display:block;width:100%;overflow:visible}svg text{font:13px "Instrument San
 (async()=>{
 const get=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw Error(f);return r.json()});let C,NEWS,HL,SH0,VW;
 try{[C,NEWS,HL,SH0,VW]=await Promise.all(['companies','notes','news','shelf','views'].map(get))}catch{document.getElementById('rows').innerHTML='<p>The company data didn’t load. Reload the page to try again.</p>';return}
+const CASE='case.html#';await get('cases/index').then(x=>x.c.forEach(c=>{if(C[c.id]&&!C[c.id].more)C[c.id].more=CASE+c.id})).catch(()=>{});
 const G={b:'Beauty and personal care',f:'Food and nutrition',w:'Health and wellness',a:'Fashion, footwear and jewellery',h:'Home, baby and pet'};
 const DS=[['Blinkit, Delhi NCR, search for “protein bar”',[['RiteBite',9],['SuperYou',9,1],['Yoga Bar',8],['Phab',8,1],['The Whole Truth',7]]],['Instamart, Bengaluru, search for “protein bar”',[['RiteBite',9],['SuperYou',9,1],['The Whole Truth',8]]]];
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),N=v=>(+v).toLocaleString('en-IN',{maximumFractionDigits:v<100?1:0});

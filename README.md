@@ -2,7 +2,7 @@
 
 A page that follows Indian consumer brands over time, to help a venture team decide which founders to speak to first.
 
-`index.html` is the tracker, covering 60 companies from public sources. `deconstruct.html` is a detailed case on one of them.
+`index.html` is the tracker, covering 60 companies from public sources. `deconstruct.html` is a detailed case on one of them. `case.html` holds the other detailed cases, one file per company in `data/cases/`, opened as `case.html#foxtale`.
 
 ## Put it online
 

@@ -1,0 +1,44 @@
+{
+"g": [
+[
+"b",
+"Beauty and personal care"
+],
+[
+"f",
+"Food and nutrition"
+],
+[
+"w",
+"Health and wellness"
+],
+[
+"a",
+"Fashion, footwear and jewellery"
+],
+[
+"h",
+"Home, baby and pet"
+]
+],
+"c": [
+{
+"id": "foxtale",
+"n": "Foxtale",
+"g": "b",
+"q": "Revenue nearly doubled, and costs grew by slightly more than revenue did"
+},
+{
+"id": "henfruit",
+"n": "Henfruit",
+"g": "f",
+"q": "A company built without investors, in a business that leaves about a rupee an egg"
+},
+{
+"id": "palmonas",
+"n": "Palmonas",
+"g": "a",
+"q": "Sales rose six times, and the case has since moved from advertising to shops"
+}
+]
+}
