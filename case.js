@@ -58,6 +58,6 @@ app.addEventListener('change',e=>{if(e.target.id==='go')location.hash=e.target.v
 /* section links scroll without touching the hash, which names the company */
 app.addEventListener('click',e=>{const a=e.target.closest('a[data-s]');if(a){e.preventDefault();$('s'+a.dataset.s).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
-async function route(){const id=location.hash.slice(1);try{IDX=IDX||await get('data/cases/index.json');if(!id)return list();if(!IDX.c.some(c=>c.id===id)){return list()}show(await get('data/cases/'+id+'.json'))}catch(e){console.error(e);app.innerHTML=`<p class="band">This case didn’t load. <a href="${home}">Back to all the companies</a></p>`}}
+async function route(){const id=location.hash.slice(1);try{IDX=IDX||await get('data/cases/index.json');if(!id)return list();if(!IDX.c.some(c=>c.id===id)){return list()}const own=IDX.c.find(c=>c.id===id).u;if(own)return location.replace(own);show(await get('data/cases/'+id+'.json'))}catch(e){console.error(e);app.innerHTML=`<p class="band">This case didn’t load. <a href="${home}">Back to all the companies</a></p>`}}
 if(typeof module==='undefined'){addEventListener('hashchange',route);route()}
 }
