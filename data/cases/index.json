@@ -23,11 +23,317 @@
  ],
  "c": [
   {
+   "id": "anveshan",
+   "n": "Anveshan",
+   "g": "f",
+   "q": "Ghee and oil leave INR 42, and the next sale took INR 44 of advertising"
+  },
+  {
+   "id": "asaya",
+   "n": "Asaya",
+   "g": "b",
+   "q": "INR 35 Cr expected this year, INR 400 Cr paid in August"
+  },
+  {
+   "id": "beyond",
+   "n": "Beyond Appliances",
+   "g": "h",
+   "q": "INR 500 Cr a year is about 3 lakh kitchens"
+  },
+  {
+   "id": "bluetea",
+   "n": "Blue Tea",
+   "g": "f",
+   "q": "Profitable without investors, and aiming for nearly six times the sales"
+  },
+  {
+   "id": "boldcare",
+   "n": "Bold Care",
+   "g": "w",
+   "q": "INR 181 of cost for every extra INR 100 sold, much of it not itemised"
+  },
+  {
+   "id": "boldfit",
+   "n": "Boldfit",
+   "g": "w",
+   "q": "It raised more than a year’s revenue while making a profit"
+  },
+  {
+   "id": "bonkers",
+   "n": "Bonkers Corner",
+   "g": "a",
+   "q": "A hundred shops at up to INR 3 Cr each, on a USD 15 Mn round"
+  },
+  {
+   "id": "chosen",
+   "n": "CHOSEN",
+   "g": "b",
+   "q": "70% of revenue from returning customers, and a doctor at the start of each"
+  },
+  {
+   "id": "clayco",
+   "n": "ClayCo",
+   "g": "b",
+   "q": "INR 72 Cr in its third year, from products people finish slowly"
+  },
+  {
+   "id": "comet",
+   "n": "Comet",
+   "g": "a",
+   "q": "Fast growth, with costs that have risen just as fast"
+  },
+  {
+   "id": "daily",
+   "n": "DailyObjects",
+   "g": "a",
+   "q": "The plan is to double to INR 400 Cr in the year it opens its first 30 shops"
+  },
+  {
    "id": "decon",
    "n": "Deconstruct",
    "g": "b",
    "q": "Revenue reached INR 165 Cr, and the price depends on how much of it is repeat purchase",
    "u": "deconstruct.html"
+  },
+  {
+   "id": "fastup",
+   "n": "Fast&Up (Fullife)",
+   "g": "f",
+   "q": "Advertising more than doubled, and the question is what it bought"
+  },
+  {
+   "id": "foxtale",
+   "n": "Foxtale",
+   "g": "b",
+   "q": "Revenue nearly doubled, and costs grew by slightly more than revenue did"
+  },
+  {
+   "id": "gramiyaa",
+   "n": "Gramiyaa",
+   "g": "f",
+   "q": "Its own mill, INR 110 Cr of value and a loss that went from almost nothing to INR 4 Cr"
+  },
+  {
+   "id": "henfruit",
+   "n": "Henfruit",
+   "g": "f",
+   "q": "A company built without investors, in a business that leaves about a rupee an egg"
+  },
+  {
+   "id": "hyeglo",
+   "n": "Hyeglo Beauty",
+   "g": "b",
+   "q": "Three products above INR 799, and seven crore to find who pays that"
+  },
+  {
+   "id": "indewild",
+   "n": "indē wild",
+   "g": "b",
+   "q": "A founder’s audience kept advertising low, until FY26"
+  },
+  {
+   "id": "island",
+   "n": "ISLAND Beauty",
+   "g": "b",
+   "q": "What remains when the founder stops posting"
+  },
+  {
+   "id": "kiro",
+   "n": "Kiro Beauty",
+   "g": "b",
+   "q": "INR 500 Cr in four years without an investor"
+  },
+  {
+   "id": "kleenest",
+   "n": "KleeNest",
+   "g": "h",
+   "q": "Ten lakh families, and how little each one spends on dishwash"
+  },
+  {
+   "id": "legendoftoys",
+   "n": "Legend of Toys",
+   "g": "h",
+   "q": "Toy cars that adults also buy, at a claimed INR 30 Cr a year after 18 months"
+  },
+  {
+   "id": "lickicious",
+   "n": "Lickicious",
+   "g": "h",
+   "q": "A factory first, and how full it has to be"
+  },
+  {
+   "id": "mosaic",
+   "n": "Man Matters (Mosaic)",
+   "g": "w",
+   "q": "The largest company here, valued at twice what it was in April"
+  },
+  {
+   "id": "mokobara",
+   "n": "Mokobara",
+   "g": "a",
+   "q": "A suitcase lasts ten years, so the next customer is always a new one"
+  },
+  {
+   "id": "moromaa",
+   "n": "MoroMaa",
+   "g": "b",
+   "q": "INR 1.5 Cr, one founder and two products that sold out"
+  },
+  {
+   "id": "moxie",
+   "n": "Moxie Beauty",
+   "g": "b",
+   "q": "The growth claim fits the filed accounts, which is less common than it sounds"
+  },
+  {
+   "id": "mymuse",
+   "n": "MyMuse",
+   "g": "w",
+   "q": "INR 54 Cr of sales and a INR 4 Cr loss, in a category that lost its rival INR 58 Cr"
+  },
+  {
+   "id": "nathabit",
+   "n": "Nat Habit",
+   "g": "b",
+   "q": "From 20,000 shops to 2 lakh, with products that don’t keep for long"
+  },
+  {
+   "id": "neemans",
+   "n": "Neeman’s",
+   "g": "a",
+   "q": "Growth that started paying for itself, just before a plan for 500 shops"
+  },
+  {
+   "id": "ptal",
+   "n": "P-TAL",
+   "g": "h",
+   "q": "The company said INR 50 Cr a year, and the accounts say INR 30 Cr"
+  },
+  {
+   "id": "palmonas",
+   "n": "Palmonas",
+   "g": "a",
+   "q": "Sales rose six times, and the case has since moved from advertising to shops"
+  },
+  {
+   "id": "peesafe",
+   "n": "Pee Safe",
+   "g": "w",
+   "q": "It called itself profitable in January and filed a loss for the same year"
+  },
+  {
+   "id": "perfora",
+   "n": "Perfora",
+   "g": "w",
+   "q": "The margin repair looks larger in one line of the accounts than in the total"
+  },
+  {
+   "id": "plum",
+   "n": "Plum",
+   "g": "b",
+   "q": "Profitable at INR 515 Cr, and looking for money it may not need"
+  },
+  {
+   "id": "proteinpantry",
+   "n": "Protein Pantry",
+   "g": "f",
+   "q": "Frozen food sells only as fast as the freezer space it can get"
+  },
+  {
+   "id": "renee",
+   "n": "Renee Cosmetics",
+   "g": "b",
+   "q": "The FY27 profit target works, by about INR 4 Cr"
+  },
+  {
+   "id": "skininspired",
+   "n": "SkinInspired",
+   "g": "b",
+   "q": "Two beauty companies own a part of it, at INR 7 Cr of revenue"
+  },
+  {
+   "id": "sleepyowl",
+   "n": "Sleepy Owl",
+   "g": "f",
+   "q": "Close to break-even after growing 86%, at about twice its revenue"
+  },
+  {
+   "id": "sleepycat",
+   "n": "SleepyCat",
+   "g": "h",
+   "q": "INR 98 Cr of sales, INR 3 Cr in the bank and no new funding on record"
+  },
+  {
+   "id": "superbottoms",
+   "n": "SuperBottoms",
+   "g": "h",
+   "q": "The loss more than halved with advertising held flat, and growth slowed to 12%"
+  },
+  {
+   "id": "superyou",
+   "n": "SuperYou",
+   "g": "f",
+   "q": "INR 1,000 Cr is about seven lakh wafers a day"
+  },
+  {
+   "id": "sweetkaram",
+   "n": "Sweet Karam Coffee",
+   "g": "f",
+   "q": "A snack company that lost INR 54 on every INR 100, and nearly doubled its value"
+  },
+  {
+   "id": "pantproject",
+   "n": "The Pant Project",
+   "g": "a",
+   "q": "INR 109 Cr for 125 shops leaves INR 87 lakh for each"
+  },
+  {
+   "id": "souled",
+   "n": "The Souled Store",
+   "g": "a",
+   "q": "INR 11 of advertising per INR 100 sold, and a profit that depends on its shops"
+  },
+  {
+   "id": "twt",
+   "n": "The Whole Truth",
+   "g": "f",
+   "q": "Goods take INR 61 of every INR 100, and investors paid 17 times revenue"
+  },
+  {
+   "id": "theater",
+   "n": "Theater",
+   "g": "a",
+   "q": "The value rose 4.5 times in two years, on accounts that stop at FY25"
+  },
+  {
+   "id": "troovy",
+   "n": "Troovy",
+   "g": "f",
+   "q": "INR 145 Cr raised in 2026, against INR 6 Cr of revenue on file"
+  },
+  {
+   "id": "vahdam",
+   "n": "Vahdam",
+   "g": "f",
+   "q": "What INR 1,200 Cr would buy, once the profit is taken apart"
+  },
+  {
+   "id": "wow",
+   "n": "WOW Skin Science",
+   "g": "b",
+   "q": "Costs fell by INR 114 Cr in a year and revenue by INR 98 Cr"
+  },
+  {
+   "id": "zoff",
+   "n": "Zoff",
+   "g": "f",
+   "q": "Spices leave INR 34 in every INR 100, and advertising now takes INR 20 of it"
+  },
+  {
+   "id": "zouk",
+   "n": "Zouk",
+   "g": "a",
+   "q": "Two funding rounds in six months, and an advertising bill that has to fall"
   }
  ]
 }
